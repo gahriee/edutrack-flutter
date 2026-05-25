@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "193078172629",
+    "project_id": "edutrack-c5b57",
+    "storage_bucket": "edutrack-c5b57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:193078172629:android:6f01221ef61bb85bf33b5c",
+        "android_client_info": {
+          "package_name": "com.example.edutrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "193078172629-ftm6i1pittontb9p7r524qv025s7k2m8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkZt_Str8MhhVdH5aBfbhgzsrZ7tz7Ifw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "193078172629-ftm6i1pittontb9p7r524qv025s7k2m8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "193078172629-a1f0ikdf0q830ltr9atdocmdkadem5dt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.EduTrack"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
